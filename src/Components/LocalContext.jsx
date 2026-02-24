@@ -6,7 +6,7 @@ const LocalContext = () => {
     <section className="bg-white text-[#0A192F] py-24 px-6 md:px-12 relative overflow-hidden">
       <div className="max-w-7xl mx-auto flex flex-col-reverse lg:flex-row gap-16 items-center">
         
-        {/* Text */}
+        {/* Text Section */}
         <motion.div 
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -14,7 +14,6 @@ const LocalContext = () => {
           transition={{ duration: 0.8 }}
           className="lg:w-1/2 flex flex-col gap-6 z-10"
         >
-          {/* Yahan se Local Context wala text hata diya hai */}
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl leading-tight">
             Thiruvananthapuram-based. That is not incidental.
           </h2>
@@ -38,7 +37,7 @@ const LocalContext = () => {
           </div>
         </motion.div>
 
-        {/* Image */}
+        {/* Image Section */}
         <motion.div 
           initial={{ opacity: 0, scale: 0.95 }}
           whileInView={{ opacity: 1, scale: 1 }}
@@ -47,10 +46,13 @@ const LocalContext = () => {
           className="lg:w-1/2 relative h-[400px] lg:h-[600px] w-full"
         >
           <img 
-            src="https://images.unsplash.com/photo-1590487988256-9ed24133863e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
-            alt="Thiruvananthapuram architecture vibe" 
-            className="w-full h-full object-cover shadow-xl"
+            // Nayi image jo tech + local trust ko represent karti hai
+            src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+            alt="Modern collaborative workspace in Thiruvananthapuram" 
+            className="w-full h-full object-cover shadow-2xl rounded-sm"
           />
+          {/* Ek subtle overlay effect image ke upar depth ke liye */}
+          <div className="absolute inset-0 bg-[#0A192F]/5 pointer-events-none"></div>
         </motion.div>
 
       </div>

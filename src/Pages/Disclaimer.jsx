@@ -21,9 +21,8 @@ const Disclaimer = () => {
           <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl leading-tight text-[#0D1B2A]">
             Disclaimer
           </h1>
-          <p className="text-gray-500 text-sm md:text-base tracking-wider uppercase mt-2 border-b border-[#E8E1D9] pb-6">
-            Effective Date: [Insert Date] &nbsp;|&nbsp; Last Updated: [Insert Date]
-          </p>
+          {/* Date section removed for a cleaner look */}
+          <div className="border-b border-[#E8E1D9] w-full mt-2"></div>
         </motion.div>
       </section>
 
